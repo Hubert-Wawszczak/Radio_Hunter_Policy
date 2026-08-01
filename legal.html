@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Legal — RadioHunter</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: system-ui, Segoe UI, Roboto, sans-serif;
+      line-height: 1.55;
+      max-width: 42rem;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+    h1, h2, h3 { line-height: 1.25; }
+    table { border-collapse: collapse; width: 100%; font-size: 0.92rem; }
+    th, td { border: 1px solid #8884; padding: 0.4rem 0.5rem; vertical-align: top; }
+    .meta { opacity: 0.85; font-size: 0.95rem; }
+    hr { margin: 2rem 0; border: none; border-top: 1px solid #8884; }
+    code { font-size: 0.9em; }
+    ul { padding-left: 1.25rem; }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin: 1rem 0 1.25rem;
+      border-bottom: 1px solid #8884;
+      padding-bottom: 0.5rem;
+    }
+    .tabs button {
+      font: inherit;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: 1px solid #8886;
+      border-radius: 0.4rem;
+      padding: 0.4rem 0.7rem;
+      background: transparent;
+      color: inherit;
+    }
+    .tabs button[aria-selected="true"] {
+      background: #8882;
+      border-color: #888a;
+      font-weight: 600;
+    }
+    .panel { display: none; }
+    .panel.active { display: block; }
+  </style>
+</head>
+<body>
+  <p class="meta">
+    <strong>RadioHunter: Guess The Country</strong>
+    (<code>com.radioguessr.radio_guessr</code>)<br />
+    Administrator: twórca aplikacji RadioHunter / developer of RadioHunter<br />
+    Kontakt: <a href="mailto:chmurka.hw@gmail.com">chmurka.hw@gmail.com</a><br />
+    Ostatnia aktualizacja: 2026-08-01
+  </p>
+
+  <nav class="tabs" role="tablist" aria-label="Legal documents">
+    <button type="button" role="tab" id="tab-privacy" aria-controls="panel-privacy"
+      data-tab="privacy" aria-selected="true">
+      Polityka prywatności / Privacy Policy
+    </button>
+    <button type="button" role="tab" id="tab-safety" aria-controls="panel-safety"
+      data-tab="safety" aria-selected="false">
+      Bezpieczeństwo danych / Data safety
+    </button>
+  </nav>
+
+  <!-- ========== Privacy ========== -->
+  <section id="panel-privacy" class="panel active" role="tabpanel" aria-labelledby="tab-privacy">
+    <h1>Polityka prywatności / Privacy Policy</h1>
+
+    <h2 id="privacy-pl">Wersja polska</h2>
+
+    <h3>1. Kim jesteśmy</h3>
+    <p>Niniejsza Polityka opisuje, jak aplikacja RadioHunter przetwarza dane przy korzystaniu z gry na Androidzie.</p>
+
+    <h3>2. Jakie dane przetwarzamy</h3>
+    <table>
+      <thead><tr><th>Kategoria</th><th>Przykłady</th><th>Cel</th></tr></thead>
+      <tbody>
+        <tr><td>Dane lokalne</td><td>Wyniki, Elo, Radio, ustawienia, Daily, osiągnięcia lokalne</td><td>Działanie gry / zapis lokalny</td></tr>
+        <tr><td>Firebase Auth</td><td>Anonimowy UID (bez wymaganego e-maila/hasła)</td><td>Ranking i uprawnienia w chmurze</td></tr>
+        <tr><td>Firestore</td><td>Nick, Elo/punkty, Premium, config reklam, pokoje online</td><td>Rankingi, multiplayer, Premium</td></tr>
+        <tr><td>Play Games (opcjonalnie)</td><td>ID gracza, nick, tablice, Saved Games</td><td>Logowanie opcjonalne, rankingi PGS</td></tr>
+        <tr><td>Zakupy Play</td><td>Token zakupu / ID produktu (weryfikacja Cloud Functions)</td><td>Premium i paczki Radio</td></tr>
+        <tr><td>AdMob</td><td>Dane reklamowe wg polityki Google</td><td>Reklamy interstitial / rewarded</td></tr>
+        <tr><td>Lokalizacja w grze</td><td>Pin zgadywania na mapie + współrzędne stacji</td><td>Wynik gry — <strong>bez</strong> ciągłego śledzenia GPS</td></tr>
+      </tbody>
+    </table>
+    <p>Nie sprzedajemy danych osobowych. Konto e-mail nie jest wymagane, aby zacząć grać.</p>
+
+    <h3>3. Cele</h3>
+    <p>Świadczenie gry, rankingi, multiplayer, zakupy, reklamy (bez Premium), bezpieczeństwo (weryfikacja zakupów), konfiguracja zdalna.</p>
+
+    <h3>4. Odbiorcy</h3>
+    <p>Google (Firebase, AdMob, Play Billing, Play Games), dostawcy kafelków map i Radio Browser API. Przetwarzanie może odbywać się poza EOG zgodnie z zasadami Google.</p>
+
+    <h3>5. Okres przechowywania</h3>
+    <p>Lokalnie — do odinstalowania / wyczyszczenia danych. W chmurze — do wniosku o usunięcie lub ustania potrzeby rankingu/Premium.</p>
+
+    <h3>6. Prawa (RODO)</h3>
+    <p>Dostęp, sprostowanie, usunięcie, ograniczenie, przeniesienie, sprzeciw — wg prawa. Kontakt powyżej. Skarga: UODO (PL) / właściwy organ.</p>
+
+    <h3>7. Dzieci</h3>
+    <p>Aplikacja nie jest skierowana do dzieci poniżej 13 lat.</p>
+
+    <h3>8. Bezpieczeństwo</h3>
+    <p>HTTPS, weryfikacja zakupów po stronie serwera, reguły Firestore. Żaden system nie jest w 100% bezpieczny. Szczegóły: <a href="#safety" data-switch-tab="safety">Bezpieczeństwo danych</a>.</p>
+
+    <h3>9. Zmiany</h3>
+    <p>Aktualizacje pod tym samym URL z nową datą.</p>
+
+    <h3>10. Kontakt</h3>
+    <p><a href="mailto:chmurka.hw@gmail.com">chmurka.hw@gmail.com</a></p>
+
+    <hr />
+
+    <h2 id="privacy-en">English version</h2>
+
+    <h3>1. Who we are</h3>
+    <p>This Privacy Policy explains how RadioHunter processes data when you use the Android game.</p>
+
+    <h3>2. What data we process</h3>
+    <table>
+      <thead><tr><th>Category</th><th>Examples</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td>On-device storage</td><td>Scores, Elo, Radio, settings, Daily, local achievements</td><td>Gameplay / offline save</td></tr>
+        <tr><td>Firebase Auth</td><td>Anonymous UID (no email/password required to play)</td><td>Cloud leaderboards &amp; entitlements</td></tr>
+        <tr><td>Firestore</td><td>Display name, Elo/points, Premium, ads config, online rooms</td><td>Rankings, multiplayer, Premium</td></tr>
+        <tr><td>Play Games (optional)</td><td>Player ID, name, boards, Saved Games</td><td>Optional sign-in, PGS sync</td></tr>
+        <tr><td>Play Billing</td><td>Purchase token / product IDs (Cloud Functions verify)</td><td>Premium &amp; Radio packs</td></tr>
+        <tr><td>AdMob</td><td>Advertising data per Google policies</td><td>Interstitial &amp; rewarded ads</td></tr>
+        <tr><td>Gameplay locations</td><td>Guess pin &amp; station coordinates</td><td>Scoring — <strong>not</strong> continuous device GPS tracking</td></tr>
+      </tbody>
+    </table>
+    <p>We do not sell personal data.</p>
+
+    <h3>3. Purposes</h3>
+    <p>Provide the game, rankings, multiplayer, purchases, ads (non-Premium), abuse prevention, remote config.</p>
+
+    <h3>4. Recipients</h3>
+    <p>Google (Firebase, AdMob, Play Billing, Play Games), map tile providers, Radio Browser API. Processing may occur in various regions under Google’s terms.</p>
+
+    <h3>5. Retention</h3>
+    <p>Local until uninstall/clear data. Cloud until deletion request or when no longer needed.</p>
+
+    <h3>6. Your rights (GDPR where applicable)</h3>
+    <p>Access, rectification, erasure, restriction, portability, objection. Contact above. You may complain to a supervisory authority.</p>
+
+    <h3>7. Children</h3>
+    <p>Not directed to children under 13.</p>
+
+    <h3>8. Security</h3>
+    <p>HTTPS, server-side purchase verification, Firestore rules. No system is 100% secure. Details: <a href="#safety" data-switch-tab="safety">Data safety</a>.</p>
+
+    <h3>9. Changes</h3>
+    <p>Updates on this URL with a new date.</p>
+
+    <h3>10. Contact</h3>
+    <p><a href="mailto:chmurka.hw@gmail.com">chmurka.hw@gmail.com</a></p>
+  </section>
+
+  <!-- ========== Data safety ========== -->
+  <section id="panel-safety" class="panel" role="tabpanel" aria-labelledby="tab-safety" hidden>
+    <h1>Bezpieczeństwo danych / Data safety</h1>
+    <p class="meta">
+      Ta strona podsumowuje praktyki w stylu formularza Google Play „Data safety”.
+      Pełny opis: <a href="#privacy" data-switch-tab="privacy">polityka prywatności</a>.
+    </p>
+
+    <h2 id="safety-pl">Wersja polska</h2>
+
+    <h3>1. Przegląd</h3>
+    <ul>
+      <li>Dane są zbierane — głównie do działania gry, rankingów, zakupów i reklam.</li>
+      <li>Dane mogą być udostępniane usługom Google (Firebase, AdMob, Play Billing, Play Games) oraz dostawcom map / katalogu stacji w zakresie potrzebnym do działania.</li>
+      <li><strong>Nie sprzedajemy</strong> danych osobowych.</li>
+      <li>Konto e-mail / telefon <strong>nie jest wymagane</strong>, aby zacząć grać (Firebase Auth anonimowy).</li>
+    </ul>
+
+    <h3>2. Dane zbierane</h3>
+    <table>
+      <thead><tr><th>Typ danych (Play)</th><th>Co u nas</th><th>Cel</th><th>Wymagane?</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>Identyfikatory aplikacji / użytkownika</td>
+          <td>Anonimowy UID Firebase; opcjonalnie ID Play Games</td>
+          <td>Rankingi, Premium, multiplayer, sync PGS</td>
+          <td>UID — tak (chmura); PGS — opcjonalnie</td>
+        </tr>
+        <tr>
+          <td>Imię / nazwa użytkownika</td>
+          <td>Nick / nazwa wyświetlana</td>
+          <td>Rankingi, pokoje online</td>
+          <td>Do udziału w rankingach / multiplayer</td>
+        </tr>
+        <tr>
+          <td>Aktywność w aplikacji</td>
+          <td>Wyniki, Elo, punkty Daily/Weekly/Streak, stan pokoi</td>
+          <td>Rozgrywka, rankingi, multiplayer</td>
+          <td>Tak (funkcje gry)</td>
+        </tr>
+        <tr>
+          <td>Zakupy w aplikacji</td>
+          <td>Token zakupu / ID produktu (weryfikacja Cloud Functions)</td>
+          <td>Premium, paczki Radio</td>
+          <td>Tylko przy zakupie</td>
+        </tr>
+        <tr>
+          <td>Identyfikatory reklamowe</td>
+          <td>Dane zbierane przez AdMob (wg polityki Google)</td>
+          <td>Reklamy interstitial / rewarded</td>
+          <td>W wersji bez Premium</td>
+        </tr>
+        <tr>
+          <td>Lokalizacja</td>
+          <td>Pin zgadywania na mapie + współrzędne stacji z katalogu</td>
+          <td>Liczenie wyniku</td>
+          <td>Tak (rozgrywka) — <strong>bez</strong> ciągłego GPS urządzenia</td>
+        </tr>
+        <tr>
+          <td>Dane lokalne na urządzeniu</td>
+          <td>Ustawienia, saldo Radio, Daily, osiągnięcia lokalne itd.</td>
+          <td>Działanie offline / zapis lokalny</td>
+          <td>Tak (lokalnie)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Nie zbieramy świadomie danych kontaktowych (e-mail, telefon) ani danych finansowych karty — płatności obsługuje Google Play.</p>
+
+    <h3>3. Udostępnianie danych</h3>
+    <p>Dane mogą być przetwarzane / udostępniane w ramach usług potrzebnych do działania Aplikacji:</p>
+    <ul>
+      <li><strong>Google Firebase</strong> (Auth, Firestore, Cloud Functions) — konta anonimowe, rankingi, multiplayer, weryfikacja zakupów</li>
+      <li><strong>Google AdMob</strong> — reklamy (użytkownicy bez Premium)</li>
+      <li><strong>Google Play</strong> — Billing, opcjonalnie Play Games Services</li>
+      <li><strong>Dostawcy kafelków map</strong> oraz <strong>Radio Browser API</strong> — dane techniczne połączenia / stacje</li>
+    </ul>
+    <p>Nie sprzedajemy danych osobowych stronom trzecim w celach marketingowych poza powyższymi usługami reklamowymi Google.</p>
+
+    <h3>4. Praktyki bezpieczeństwa</h3>
+    <ul>
+      <li>Połączenia z usługami chmurowymi przez <strong>HTTPS</strong>.</li>
+      <li>Weryfikacja zakupów <strong>po stronie serwera</strong> (Cloud Functions).</li>
+      <li><strong>Reguły dostępu Firestore</strong> ograniczające odczyt/zapis.</li>
+      <li>Żaden system nie jest w 100% bezpieczny.</li>
+    </ul>
+
+    <h3>5. Przechowywanie i usuwanie</h3>
+    <ul>
+      <li><strong>Lokalnie:</strong> do odinstalowania aplikacji lub wyczyszczenia danych w ustawieniach Androida.</li>
+      <li><strong>W chmurze (Firebase / Play Games):</strong> do wniosku o usunięcie lub ustania potrzeby rankingu / Premium.</li>
+    </ul>
+    <p>
+      Wniosek o usunięcie danych konta / rankingu:
+      <a href="mailto:chmurka.hw@gmail.com">chmurka.hw@gmail.com</a>
+      (podaj nick / przybliżoną datę gry, jeśli to możliwe).
+    </p>
+
+    <h3>6. Dzieci</h3>
+    <p>Aplikacja nie jest skierowana do dzieci poniżej 13 lat.</p>
+
+    <h3>7. Kontakt</h3>
+    <p><a href="mailto:chmurka.hw@gmail.com">chmurka.hw@gmail.com</a></p>
+
+    <hr />
+
+    <h2 id="safety-en">English version</h2>
+
+    <h3>1. Overview</h3>
+    <ul>
+      <li>Data is collected — mainly for gameplay, rankings, purchases, and ads.</li>
+      <li>Data may be shared with Google services (Firebase, AdMob, Play Billing, Play Games) and map / station catalog providers as needed to operate the App.</li>
+      <li>We do <strong>not sell</strong> personal data.</li>
+      <li>Email / phone is <strong>not required</strong> to start playing (anonymous Firebase Auth).</li>
+    </ul>
+
+    <h3>2. Data collected</h3>
+    <table>
+      <thead><tr><th>Play data type</th><th>What we use</th><th>Purpose</th><th>Required?</th></tr></thead>
+      <tbody>
+        <tr>
+          <td>App / user IDs</td>
+          <td>Anonymous Firebase UID; optional Play Games ID</td>
+          <td>Leaderboards, Premium, multiplayer, PGS sync</td>
+          <td>UID — yes (cloud); PGS — optional</td>
+        </tr>
+        <tr>
+          <td>Name</td>
+          <td>Display name / nickname</td>
+          <td>Leaderboards, online rooms</td>
+          <td>For rankings / multiplayer</td>
+        </tr>
+        <tr>
+          <td>App activity</td>
+          <td>Scores, Elo, Daily/Weekly/Streak points, room state</td>
+          <td>Gameplay, rankings, multiplayer</td>
+          <td>Yes (game features)</td>
+        </tr>
+        <tr>
+          <td>In-app purchases</td>
+          <td>Purchase token / product IDs (Cloud Functions verify)</td>
+          <td>Premium, Radio packs</td>
+          <td>Only when purchasing</td>
+        </tr>
+        <tr>
+          <td>Advertising ID</td>
+          <td>Data collected by AdMob (per Google policies)</td>
+          <td>Interstitial &amp; rewarded ads</td>
+          <td>Non-Premium builds</td>
+        </tr>
+        <tr>
+          <td>Location</td>
+          <td>Map guess pin &amp; station coordinates from catalogs</td>
+          <td>Scoring</td>
+          <td>Yes (gameplay) — <strong>not</strong> continuous device GPS</td>
+        </tr>
+        <tr>
+          <td>On-device storage</td>
+          <td>Settings, Radio balance, Daily, local achievements, etc.</td>
+          <td>Offline play / local save</td>
+          <td>Yes (local)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>We do not knowingly collect contact details (email, phone) or card financial data — payments are handled by Google Play.</p>
+
+    <h3>3. Data sharing</h3>
+    <p>Data may be processed / shared with services required to run the App:</p>
+    <ul>
+      <li><strong>Google Firebase</strong> (Auth, Firestore, Cloud Functions) — anonymous accounts, rankings, multiplayer, purchase verification</li>
+      <li><strong>Google AdMob</strong> — ads (non-Premium users)</li>
+      <li><strong>Google Play</strong> — Billing; optionally Play Games Services</li>
+      <li><strong>Map tile providers</strong> and <strong>Radio Browser API</strong> — connection / station data</li>
+    </ul>
+    <p>We do not sell personal data to third parties for marketing beyond Google’s advertising services above.</p>
+
+    <h3>4. Security practices</h3>
+    <ul>
+      <li>Cloud traffic over <strong>HTTPS</strong>.</li>
+      <li><strong>Server-side</strong> purchase verification (Cloud Functions).</li>
+      <li><strong>Firestore security rules</strong> restricting read/write access.</li>
+      <li>No system is 100% secure.</li>
+    </ul>
+
+    <h3>5. Retention &amp; deletion</h3>
+    <ul>
+      <li><strong>On device:</strong> until you uninstall or clear app data in Android settings.</li>
+      <li><strong>In the cloud (Firebase / Play Games):</strong> until a deletion request or when no longer needed for rankings / Premium.</li>
+    </ul>
+    <p>
+      To request deletion of account / ranking data:
+      <a href="mailto:chmurka.hw@gmail.com">chmurka.hw@gmail.com</a>
+      (include display name / approximate play date if possible).
+    </p>
+
+    <h3>6. Children</h3>
+    <p>Not directed to children under 13.</p>
+
+    <h3>7. Contact</h3>
+    <p><a href="mailto:chmurka.hw@gmail.com">chmurka.hw@gmail.com</a></p>
+  </section>
+
+  <script>
+    (function () {
+      var VALID = { privacy: true, safety: true };
+
+      function normalizeTab(raw) {
+        if (!raw) return null;
+        var t = String(raw).toLowerCase().replace(/^#/, '');
+        if (t === 'data-safety' || t === 'datasafety') t = 'safety';
+        if (t === 'privacy-policy' || t === 'privacypolicy') t = 'privacy';
+        return VALID[t] ? t : null;
+      }
+
+      function resolveInitialTab() {
+        try {
+          var params = new URLSearchParams(window.location.search || '');
+          var fromQuery = normalizeTab(params.get('tab'));
+          if (fromQuery) return fromQuery;
+        } catch (e) { /* ignore */ }
+        var hash = (window.location.hash || '').replace(/^#/, '');
+        var fromHash = normalizeTab(hash);
+        if (fromHash) return fromHash;
+        return 'privacy';
+      }
+
+      function switchTab(tab, updateHistory) {
+        tab = normalizeTab(tab) || 'privacy';
+        var buttons = document.querySelectorAll('.tabs [role="tab"]');
+        var panels = document.querySelectorAll('.panel');
+        for (var i = 0; i < buttons.length; i++) {
+          var btn = buttons[i];
+          var selected = btn.getAttribute('data-tab') === tab;
+          btn.setAttribute('aria-selected', selected ? 'true' : 'false');
+        }
+        for (var j = 0; j < panels.length; j++) {
+          var panel = panels[j];
+          var active = panel.id === 'panel-' + tab;
+          panel.classList.toggle('active', active);
+          if (active) panel.removeAttribute('hidden');
+          else panel.setAttribute('hidden', '');
+        }
+        document.title = tab === 'safety'
+          ? 'Data safety — RadioHunter'
+          : 'Privacy Policy — RadioHunter';
+        if (updateHistory !== false) {
+          try {
+            var url = new URL(window.location.href);
+            url.searchParams.set('tab', tab);
+            url.hash = tab;
+            history.replaceState(null, '', url.pathname + url.search + url.hash);
+          } catch (e) {
+            try { location.hash = tab; } catch (e2) { /* ignore */ }
+          }
+        }
+        try { window.scrollTo(0, 0); } catch (e) { /* ignore */ }
+      }
+
+      // Expose for in-app WebView: runJavaScript("switchTab('safety')")
+      window.switchTab = function (tab) { switchTab(tab, true); };
+
+      document.querySelectorAll('.tabs [role="tab"]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          switchTab(btn.getAttribute('data-tab'), true);
+        });
+      });
+
+      document.addEventListener('click', function (ev) {
+        var a = ev.target.closest && ev.target.closest('a[data-switch-tab]');
+        if (!a) return;
+        ev.preventDefault();
+        switchTab(a.getAttribute('data-switch-tab'), true);
+      });
+
+      window.addEventListener('hashchange', function () {
+        var t = normalizeTab((window.location.hash || '').replace(/^#/, ''));
+        if (t) switchTab(t, false);
+      });
+
+      switchTab(resolveInitialTab(), true);
+    })();
+  </script>
+</body>
+</html>
